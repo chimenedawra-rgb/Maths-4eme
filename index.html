@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math4-Progress | Révisions 4ème</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="app">
+        <section id="login-screen" class="screen active">
+            <div class="card glass">
+                <div class="icon-header">🚀</div>
+                <h1>Math4-Progress</h1>
+                <p>Prépare ton année de 4ème en t'amusant !</p>
+                <input type="text" id="username" placeholder="Ton prénom ou pseudo...">
+                <button onclick="app.login()" class="btn-primary">C'est parti !</button>
+            </div>
+        </section>
+
+        <section id="dashboard-screen" class="screen">
+            <header>
+                <div class="user-info">
+                    <span id="display-name">Bonjour !</span>
+                    <div class="xp-badge">✨ <span id="user-xp">0</span> XP</div>
+                </div>
+                <button onclick="app.showTeacher()" class="btn-secondary">Espace Prof</button>
+            </header>
+            
+            <div class="mission-card">
+                <h3>Mission du jour 🎯</h3>
+                <p>Complète un quiz pour débloquer ton premier badge !</p>
+            </div>
+
+            <div class="grid-bento" id="chapter-list">
+                </div>
+        </section>
+
+        <section id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <button onclick="app.exitQuiz()" class="btn-back">✕</button>
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-fill"></div>
+                </div>
+            </div>
+            <div id="question-container" class="glass">
+                </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
